@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#244c3d">
+  <meta name="description" content="NHỊP. — Bắt nhịp thế giới qua những câu chuyện công nghệ, kinh doanh, thể thao và giải trí.">
+  <title>NHỊP. — Bắt nhịp thế giới</title>
+  <script src="./script/theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;450;500;550;600;650;700;750;800&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./style/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="./script/translation.js" defer></script>
+  <script src="./script/script.js" defer></script>
+</head>
+<body>
+  <!-- Shared SVG symbols keep the interface crisp without an icon dependency. -->
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 21v-2a7 7 0 0 1 14 0v2m1-16a3.5 3.5 0 0 1 0 7m2 3a6 6 0 0 1 3 5"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zm0 0v6h6M8 13h8m-8 4h5"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="3"/><circle cx="16" cy="17" r="3"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="m16 3 5 5-12 12-6 1 1-6Zm-2 2 5 5M3 21l6-1"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5m10.1-4A8 8 0 0 0 5 7m-.1 9A8 8 0 0 0 19 17"/></symbol>
+    <symbol id="i-exit" viewBox="0 0 24 24"><path d="M9 4H4v16h5m5-12 4 4-4 4m-5-4h13"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="m13 2-9 12h7l-1 8 10-12h-7z"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L11 13m-1-8H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h3"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.8 13.1A9 9 0 0 1 10.9 3.2 9 9 0 1 0 20.8 13.1Z"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main-content">Đến nội dung chính</a>
+  <div id="global-alert" class="global-alert" role="alert" hidden></div>
+
+  <div id="reader-view">
+    <div class="utility-bar">
+      <div class="container site-container d-flex justify-content-between align-items-center">
+        <span id="today-date">Hôm nay</span>
+        <span class="utility-message">Chuyện thế giới. Chuyện chúng mình.</span>
+        <span class="edition"><span class="small-dot"></span> Phiên bản Việt Nam</span>
+      </div>
+    </div>
+    <header class="site-header">
+      <nav class="navbar navbar-expand-lg container site-container" aria-label="Điều hướng chính">
+        <a class="brand navbar-brand" href="#home" aria-label="NHỊP. Trang chủ"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>nhịp<span class="brand-dot">.</span></a>
+        <div class="mobile-nav-tools d-lg-none"><button class="theme-toggle theme-toggle--compact" type="button" data-appearance-open aria-label="Cài đặt giao diện" aria-haspopup="dialog" aria-controls="appearance-dialog" title="Cài đặt giao diện"><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg><span>Cài đặt</span></button><button id="menu-toggle" class="navbar-toggler" type="button" aria-controls="navbar-content" aria-expanded="false" aria-label="Mở menu"><svg class="icon"><use href="#i-menu"/></svg></button></div>
+        <div class="collapse navbar-collapse" id="navbar-content">
+          <div class="navbar-nav category-nav mx-lg-auto" aria-label="Danh mục tin tức">
+            <button class="nav-link active" data-category="all" aria-current="page">Tổng hợp</button>
+            <button class="nav-link" data-category="technology">Công nghệ</button>
+            <button class="nav-link" data-category="business">Kinh doanh</button>
+            <button class="nav-link" data-category="sports">Thể thao</button>
+            <button class="nav-link" data-category="entertainment">Giải trí</button>
+          </div>
+          <div class="nav-actions d-flex align-items-center gap-2">
+            <button class="theme-toggle d-none d-lg-inline-flex" type="button" data-appearance-open aria-label="Cài đặt giao diện" aria-haspopup="dialog" aria-controls="appearance-dialog" title="Cài đặt giao diện"><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg><span>Cài đặt</span></button>
+            <button class="icon-button search-toggle" id="search-toggle" aria-label="Tìm kiếm bài viết"><svg class="icon"><use href="#i-search"/></svg></button>
+            <a class="btn btn-primary btn-user-login" id="user-login-open" href="#account/login"><svg class="icon"><use href="#i-user"/></svg> Đăng nhập</a>
+            <details id="user-account-menu" class="user-account-menu" hidden>
+              <summary><span class="user-menu-avatar" id="user-menu-avatar" aria-hidden="true">B</span><span id="user-menu-name">Bạn đọc</span><span class="user-menu-chevron" aria-hidden="true"></span></summary>
+              <div class="user-menu-content"><span class="user-menu-label">TÀI KHOẢN BẠN ĐỌC</span><strong id="user-menu-fullname"></strong><span id="user-menu-email"></span><button type="button" id="user-logout"><svg class="icon"><use href="#i-exit"/></svg> Đăng xuất</button></div>
+            </details>
+            <button class="btn btn-admin-login" id="login-open"><svg class="icon"><use href="#i-lock"/></svg> <span>Admin Login</span></button>
+            <button class="btn btn-admin-login" id="admin-open" hidden><svg class="icon"><use href="#i-grid"/></svg> <span>Vào trang Admin</span></button>
+            <button class="icon-button" id="reader-logout" title="Đăng xuất Admin" aria-label="Đăng xuất Admin" hidden><svg class="icon"><use href="#i-exit"/></svg></button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content" class="container site-container" tabindex="-1">
+      <section class="editorial-intro" aria-labelledby="intro-heading">
+        <div class="hero-copy">
+          <p class="eyebrow">MỘT CHÚT TÒ MÒ, THÊM NHIỀU GÓC NHÌN</p>
+          <h1 id="intro-heading">Thế giới rất rộng.<br><span>Đừng lướt qua.</span></h1>
+          <p class="hero-description">Giữa dòng tin vội vã, dừng lại cùng những câu chuyện đáng đọc. Biết thêm một điều, nhìn đời thêm một cách.</p>
+          <div class="hero-actions"><button type="button" class="btn hero-read-button" data-scroll-news="true">Đọc chuyện hôm nay</button><span class="hero-small-note">Mỗi ngày, một điều thú vị.</span></div>
+        </div>
+        <div class="hero-visual"><div class="hero-photo-backdrop" aria-hidden="true"></div><figure class="hero-photo"><img src="./assets/editorial-city.jpg" alt="Góc nhìn lên những tòa nhà giữa bầu trời thành phố" fetchpriority="high"><figcaption>THẾ GIỚI QUANH TA, THEO MỘT CÁCH KHÁC.</figcaption></figure><span class="hero-stamp" aria-hidden="true"><span>CỨ TÒ MÒ</span>✳<small>CÙNG NHỊP.</small></span><div class="hero-sticky-note">Có những điều hay,<br>chỉ chờ bạn khám phá.</div><span class="hero-little-star" aria-hidden="true">✳</span></div>
+      </section>
+
+      <div class="discovery-bar">
+        <span class="discovery-label">HÔM NAY ĐỌC GÌ?</span>
+        <div class="discovery-links">
+          <button data-category="technology"><span aria-hidden="true">✳</span> Chuyện công nghệ</button>
+          <button data-category="business"><span aria-hidden="true">◈</span> Nhịp kinh doanh</button>
+          <button data-category="sports"><span aria-hidden="true">◎</span> Cùng thể thao</button>
+          <button data-category="entertainment"><span aria-hidden="true">✺</span> Một chút giải trí</button>
+        </div>
+      </div>
+
+      <section class="news-section" aria-labelledby="news-heading">
+        <div class="section-heading">
+          <div class="section-title-group"><span class="heading-line"></span><h2 id="news-heading">Dòng tin mới nhất</h2><span id="article-count" class="count-badge">2</span></div>
+          <div class="news-tools">
+            <label class="search-field" for="article-search"><svg class="icon"><use href="#i-search"/></svg><input type="search" id="article-search" placeholder="Tìm câu chuyện bạn quan tâm…" maxlength="150"><kbd>/</kbd></label>
+            <label for="sort-order" class="visually-hidden">Sắp xếp bài viết</label>
+            <select id="sort-order" class="form-select sort-select"><option value="newest">Mới nhất</option><option value="oldest">Cũ nhất</option></select>
+            <button id="refresh-news" class="icon-button refresh-button" title="Làm mới tin tức" aria-label="Làm mới tin tức"><svg class="icon"><use href="#i-refresh"/></svg></button>
+          </div>
+        </div>
+        <div class="feed-meta"><span id="feed-description">Chọn lọc mỗi ngày, dành cho bạn.</span><div class="feed-options"><button id="translate-news" class="translation-button" type="button" aria-pressed="false" aria-describedby="translation-note">Dịch sang tiếng Việt</button><label class="source-filter-label" for="source-filter">Nguồn tin <select id="source-filter"><option value="all">Tất cả</option><option value="local">Tòa soạn NHỊP.</option><option value="api">NewsAPI</option></select></label></div></div>
+        <div id="api-notice" class="api-notice" role="status" hidden></div>
+        <div id="translation-note" class="translation-note" hidden><span id="translation-status" role="status" aria-live="polite"></span><button id="retry-translation" class="translation-button" type="button" hidden>Thử dịch lại</button></div>
+        <div id="news-loading" class="loading-state" role="status" hidden><span class="spinner-border spinner-border-sm"></span> Đang tìm những câu chuyện mới…</div>
+        <div id="articles-grid" class="row g-4" aria-live="polite" aria-busy="false"></div>
+        <div id="empty-state" class="empty-state" hidden><span class="empty-icon"><svg class="icon"><use href="#i-search"/></svg></span><h3>Chưa tìm thấy câu chuyện phù hợp</h3><p id="empty-description">Hãy thử từ khóa khác hoặc khám phá một danh mục mới.</p><button class="btn btn-primary" id="reset-filters">Xem tất cả bài viết <svg class="icon"><use href="#i-arrow"/></svg></button></div>
+        <div class="feed-end" id="feed-end"><span></span><p>Bạn đã bắt nhịp tất cả câu chuyện hôm nay</p><span></span></div>
+      </section>
+
+      <section class="explore-section" aria-labelledby="explore-heading">
+        <div class="explore-heading"><p class="eyebrow">THEO MỘT NHỊP RIÊNG</p><h2 id="explore-heading">Chọn một nhịp.<br>Mở một thế giới.</h2><p>Có cả một thế giới sau mỗi điều bạn yêu thích.</p></div>
+        <div class="explore-grid">
+          <button class="topic-card topic-tech" data-category="technology"><span class="topic-symbol">✳</span><span>Công nghệ<small>Đón đầu những đổi mới</small></span><svg class="icon"><use href="#i-arrow"/></svg></button>
+          <button class="topic-card topic-business" data-category="business"><span class="topic-symbol">◈</span><span>Kinh doanh<small>Đọc vị dòng chảy thị trường</small></span><svg class="icon"><use href="#i-arrow"/></svg></button>
+          <button class="topic-card topic-sports" data-category="sports"><span class="topic-symbol">◎</span><span>Thể thao<small>Chuyển động cùng đam mê</small></span><svg class="icon"><use href="#i-arrow"/></svg></button>
+          <button class="topic-card topic-culture" data-category="entertainment"><span class="topic-symbol">✺</span><span>Giải trí<small>Thêm cảm hứng mỗi ngày</small></span><svg class="icon"><use href="#i-arrow"/></svg></button>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><div class="container site-container"><div class="footer-top"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>nhịp<span class="brand-dot">.</span></a><p>Thông tin có chọn lọc. Góc nhìn rộng mở.</p></div><div class="footer-bottom"><span>© <span id="copyright-year">2026</span> NHỊP. Bắt nhịp thế giới.</span><span>Một không gian cho những người luôn tò mò <span class="brand-dot">✳</span></span></div></div></footer>
+  </div>
+
+  <!-- Editorial posts and NewsAPI stories share a full newspaper-style reading page. -->
+  <div id="news-article-view" class="newspaper-page" hidden>
+    <header class="newspaper-masthead"><div class="newspaper-header-inner"><a class="newspaper-back" href="#home" aria-label="Trở về trang tin"><svg class="icon"><use href="#i-file"/></svg><span>Trang tin</span></a><a class="newspaper-brand" href="#home" aria-label="NHỊP. Trang chủ"><strong>nhịp<span>.</span></strong><em>Một góc nhìn mới, mỗi ngày.</em></a><div class="newspaper-header-actions"><button class="theme-toggle theme-toggle--compact" type="button" data-appearance-open aria-label="Cài đặt giao diện" aria-haspopup="dialog" aria-controls="appearance-dialog"><svg class="icon"><use href="#i-settings"/></svg><span>Cài đặt</span></button><a id="newspaper-origin-link" class="btn btn-primary" target="_blank" rel="noopener noreferrer" aria-label="Mở bài tại báo nguồn" hidden><svg class="icon"><use href="#i-external"/></svg><span>Báo gốc</span></a></div></div></header>
+    <nav class="newspaper-nav" aria-label="Chuyên mục tin tức"><a href="#home" data-category="all">Tổng hợp</a><a href="#home" data-category="technology">Công nghệ</a><a href="#home" data-category="business">Kinh doanh</a><a href="#home" data-category="sports">Thể thao</a><a href="#home" data-category="entertainment">Giải trí</a></nav>
+    <main id="news-article-main" class="newspaper-main" tabindex="-1"><div id="news-article-content"></div></main>
+    <footer class="newspaper-footer"><a class="newspaper-footer-brand" href="#home">nhịp<span>.</span></a><span>Thông tin có chọn lọc. Góc nhìn rộng mở.</span><a href="#home">Trở về trang tin</a></footer>
+  </div>
+
+  <!-- Reader registration and login have their own full-page view and storage. -->
+  <div id="user-auth-view" hidden>
+    <header class="user-auth-header"><a class="brand" href="#home" aria-label="NHỊP. Trang chủ"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>nhịp<span class="brand-dot">.</span></a><div class="user-auth-header-actions"><button class="theme-toggle theme-toggle--compact" type="button" data-appearance-open aria-label="Cài đặt giao diện" aria-haspopup="dialog" aria-controls="appearance-dialog" title="Cài đặt giao diện"><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg><span>Cài đặt</span></button><a class="user-auth-back" href="#home">Trở về trang tin</a></div></header>
+    <main class="user-auth-layout" id="user-auth-main">
+      <aside class="user-auth-story" aria-labelledby="user-story-title">
+        <div class="user-story-copy"><p class="user-auth-eyebrow">KHÔNG GIAN DÀNH CHO BẠN ĐỌC</p><h2 id="user-story-title">Luôn tò mò.<br> Luôn <span>bắt nhịp.</span></h2><p>Chào mừng bạn đến với những câu chuyện đáng đọc và những góc nhìn rộng mở mỗi ngày.</p></div>
+        <div class="auth-paper-scene" aria-hidden="true"><div class="auth-paper-shadow"></div><div class="auth-paper"><span class="auth-paper-brand">nhịp<span>.</span></span><span class="auth-paper-edition">GÓC NHÌN MỖI NGÀY</span><div class="auth-paper-art"><span>✳</span></div><strong>Thêm một câu chuyện.<br>Mở một góc nhìn.</strong><div class="auth-paper-lines"><i></i><i></i><i></i></div><span class="auth-paper-bottom">CÔNG NGHỆ · KINH DOANH · CUỘC SỐNG</span></div><span class="auth-scene-star">✳</span></div>
+        <div class="user-story-footer"><svg class="icon"><use href="#i-file"/></svg><span>Thông tin có chọn lọc. Góc nhìn rộng mở.</span></div>
+      </aside>
+      <section class="user-auth-content" aria-labelledby="user-auth-title">
+        <div class="user-auth-card">
+          <p class="user-auth-eyebrow">CÙNG NHỊP. MỖI NGÀY</p>
+          <h1 id="user-auth-title" tabindex="-1">Chào mừng trở lại.</h1>
+          <p id="user-auth-description" class="user-auth-description">Đăng nhập vào tài khoản bạn đọc của bạn.</p>
+          <nav class="user-auth-tabs" aria-label="Tài khoản bạn đọc"><a id="user-login-tab" class="active" href="#account/login" aria-current="page">Đăng nhập</a><a id="user-register-tab" href="#account/register">Đăng ký</a></nav>
+          <p id="user-auth-unavailable" class="form-feedback" role="alert" hidden></p>
+
+          <form id="user-login-form" class="user-auth-form" novalidate>
+            <div class="user-field"><label class="form-label" for="user-login-identity">Tên đăng nhập hoặc email</label><input id="user-login-identity" class="form-control" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="254" placeholder="Nhập tên đăng nhập hoặc email" required></div>
+            <div class="user-field"><label class="form-label" for="user-login-password">Mật khẩu</label><div class="password-field"><input id="user-login-password" class="form-control" name="password" type="password" autocomplete="current-password" maxlength="128" placeholder="Nhập mật khẩu" required><button type="button" class="icon-button" data-toggle-password="user-login-password" aria-label="Hiện mật khẩu" aria-pressed="false"><svg class="icon"><use href="#i-eye"/></svg></button></div></div>
+            <p id="user-login-feedback" class="form-feedback" role="alert" hidden></p>
+            <button id="user-login-submit" type="submit" class="btn btn-primary user-auth-submit"><svg class="icon"><use href="#i-user"/></svg> Đăng nhập</button>
+            <p class="user-auth-switch">Bạn chưa có tài khoản? <a href="#account/register">Đăng ký ngay</a></p>
+          </form>
+
+          <form id="user-register-form" class="user-auth-form" novalidate hidden>
+            <div class="user-field"><label class="form-label" for="user-register-name">Họ và tên</label><input id="user-register-name" class="form-control" name="name" autocomplete="name" minlength="2" maxlength="80" placeholder="Tên chúng tôi có thể gọi bạn" required></div>
+            <div class="user-field"><label class="form-label" for="user-register-username">Tên đăng nhập</label><input id="user-register-username" class="form-control" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" minlength="2" maxlength="32" aria-describedby="user-username-hint" placeholder="Ví dụ: An hoặc Minh Anh" required><div id="user-username-hint" class="form-text">2–32 ký tự. Có thể dùng tiếng Việt và khoảng trắng.</div></div>
+            <div class="user-field"><label class="form-label" for="user-register-email">Email</label><input id="user-register-email" class="form-control" name="email" type="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="254" placeholder="ban@example.com" required></div>
+            <div class="user-password-grid"><div class="user-field"><label class="form-label" for="user-register-password">Mật khẩu</label><div class="password-field"><input id="user-register-password" class="form-control" name="password" type="password" autocomplete="new-password" minlength="6" maxlength="128" placeholder="Ít nhất 6 ký tự" aria-describedby="user-password-hint" required><button type="button" class="icon-button" data-toggle-password="user-register-password" aria-label="Hiện mật khẩu" aria-pressed="false"><svg class="icon"><use href="#i-eye"/></svg></button></div></div><div class="user-field"><label class="form-label" for="user-register-confirm">Nhập lại mật khẩu</label><div class="password-field"><input id="user-register-confirm" class="form-control" name="passwordConfirm" type="password" autocomplete="new-password" minlength="6" maxlength="128" placeholder="Nhập lại mật khẩu" required><button type="button" class="icon-button" data-toggle-password="user-register-confirm" aria-label="Hiện mật khẩu" aria-pressed="false"><svg class="icon"><use href="#i-eye"/></svg></button></div></div></div>
+            <p id="user-password-hint" class="user-password-hint">Mật khẩu cần từ 6 đến 128 ký tự.</p>
+            <p id="user-register-feedback" class="form-feedback" role="alert" hidden></p>
+            <button id="user-register-submit" type="submit" class="btn btn-primary user-auth-submit"><svg class="icon"><use href="#i-plus"/></svg> Tạo tài khoản</button>
+            <p class="user-auth-switch">Bạn đã có tài khoản? <a href="#account/login">Đăng nhập</a></p>
+          </form>
+          <p class="user-auth-local-note"><svg class="icon"><use href="#i-lock"/></svg><span>Tài khoản được lưu trên trình duyệt này. Mật khẩu được băm SHA-256 trước khi lưu.</span></p>
+        </div>
+      </section>
+    </main>
+    <footer class="user-auth-footer"><span>NHỊP. — Bắt nhịp thế giới.</span><span>Một không gian cho những người luôn tò mò.</span></footer>
+  </div>
+
+  <!-- A separate, guarded application view for administrators. -->
+  <div id="admin-view" hidden>
+    <aside class="admin-sidebar">
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>nhịp<span class="brand-dot">.</span></a>
+      <span class="workspace-label">KHÔNG GIAN QUẢN TRỊ</span>
+      <nav class="admin-nav" aria-label="Điều hướng quản trị">
+        <button data-admin-tab="articles" class="active"><svg class="icon"><use href="#i-file"/></svg> Bài viết <span id="sidebar-article-count">2</span></button>
+        <button data-admin-tab="accounts"><svg class="icon"><use href="#i-users"/></svg> Tài khoản</button>
+        <button data-admin-tab="api"><svg class="icon"><use href="#i-settings"/></svg> Cấu hình API</button>
+        <button type="button" data-admin-tab="appearance" aria-controls="admin-tab-appearance"><svg class="icon"><use href="#i-eye"/></svg> Giao diện</button>
+      </nav>
+      <div class="sidebar-bottom"><a href="#home"><svg class="icon"><use href="#i-external"/></svg> Xem trang tin tức</a><div class="sidebar-user"><span class="avatar" id="admin-avatar">A</span><div><strong id="sidebar-username">admin</strong><small id="sidebar-role">Admin</small></div><button id="admin-logout" class="icon-button" title="Đăng xuất" aria-label="Đăng xuất"><svg class="icon"><use href="#i-exit"/></svg></button></div></div>
+    </aside>
+    <div class="admin-workspace">
+      <header class="admin-topbar"><span><svg class="icon"><use href="#i-grid"/></svg> Không gian quản trị <span class="breadcrumb-divider">/</span> <strong id="admin-breadcrumb">Bài viết</strong></span><div class="admin-topbar-actions"><span class="workspace-status"><span class="live-dot"></span> Lưu trên trình duyệt</span><button class="theme-toggle theme-toggle--compact" type="button" data-admin-tab="appearance" aria-label="Cài đặt giao diện" aria-controls="admin-tab-appearance" title="Cài đặt giao diện"><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg><span>Cài đặt</span></button></div></header>
+      <main class="admin-main" id="admin-main" tabindex="-1">
+        <div class="admin-heading"><div><p class="eyebrow">NHỊP. EDITORIAL STUDIO</p><h1 id="admin-title">Quản lý bài viết</h1><p id="admin-subtitle">Những câu chuyện hay bắt đầu từ đây.</p></div><button id="new-article-button" class="btn btn-primary"><svg class="icon"><use href="#i-plus"/></svg> Viết bài mới</button></div>
+        <div class="row g-3 stats-row"><div class="col-sm-4"><div class="stat-card"><span class="stat-icon"><svg class="icon"><use href="#i-file"/></svg></span><div><span>Bài viết trong thư viện</span><strong id="stat-articles">2</strong></div></div></div><div class="col-sm-4"><div class="stat-card"><span class="stat-icon green"><svg class="icon"><use href="#i-users"/></svg></span><div><span>Quản trị viên</span><strong id="stat-accounts">1</strong></div></div></div><div class="col-sm-4"><div class="stat-card"><span class="stat-icon purple"><svg class="icon"><use href="#i-globe"/></svg></span><div><span>Kết nối NewsAPI</span><strong id="stat-api" class="stat-text">Chưa cấu hình</strong></div></div></div></div>
+
+        <section id="admin-tab-articles" class="admin-panel" aria-labelledby="articles-panel-heading">
+          <div class="panel-heading admin-articles-heading"><div><h2 id="articles-panel-heading">Tất cả bài viết <span id="table-article-count" class="count-badge">2</span></h2><p>Bài viết của tòa soạn NHỊP. và tin tức từ NewsAPI.org.</p></div><button id="admin-refresh-news" class="btn btn-light" type="button"><svg class="icon"><use href="#i-refresh"/></svg> Làm mới NewsAPI</button></div>
+          <div class="admin-article-tools"><label class="admin-source-filter" for="admin-source-filter">Nguồn tin<select id="admin-source-filter" class="form-select"><option value="all">Tất cả nguồn</option><option value="local">Tòa soạn NHỊP.</option><option value="api">NewsAPI.org</option></select></label><label class="search-field table-search" for="admin-article-search"><svg class="icon"><use href="#i-search"/></svg><input id="admin-article-search" type="search" placeholder="Tìm tiêu đề, danh mục, nguồn báo…" maxlength="150" aria-label="Tìm bài viết trong thư viện"></label></div>
+          <div id="admin-news-status" class="admin-news-status" role="status" aria-live="polite"></div>
+          <div class="table-responsive"><table class="table align-middle admin-table admin-articles-table"><thead><tr><th scope="col">STT</th><th scope="col">Bài viết</th><th scope="col">Danh mục</th><th scope="col">Nguồn</th><th scope="col">Ngày đăng</th><th scope="col" class="text-end">Thao tác</th></tr></thead><tbody id="articles-table-body"></tbody></table></div>
+          <div class="panel-footnote admin-articles-footnote"><span id="admin-article-summary"></span><span>Bài tự đăng luôn được ưu tiên hiển thị trên trang chủ.</span></div>
+        </section>
+
+        <section id="admin-tab-accounts" class="admin-panel" aria-labelledby="accounts-panel-heading" hidden>
+          <div class="panel-heading"><div><h2 id="accounts-panel-heading">Tài khoản và phân quyền</h2><p>Thêm tài khoản nội bộ và chọn vai trò phù hợp cho từng người.</p></div><span class="soft-label"><svg class="icon"><use href="#i-lock"/></svg> SHA-256</span></div>
+          <form id="account-form" class="account-form" novalidate>
+            <div class="row g-3 align-items-start">
+              <div class="col-md-6 col-xl-3"><label class="form-label" for="new-username">Tên đăng nhập</label><input class="form-control" id="new-username" name="username" autocomplete="off" placeholder="Ví dụ: An hoặc Minh Anh" minlength="2" maxlength="32" aria-describedby="new-username-hint" required><div class="form-text" id="new-username-hint">2–32 ký tự. Có thể dùng tiếng Việt và khoảng trắng.</div></div>
+              <div class="col-md-6 col-xl-3"><label class="form-label" for="new-password">Mật khẩu</label><div class="password-field"><input class="form-control" id="new-password" name="password" type="password" autocomplete="new-password" placeholder="Ít nhất 6 ký tự" minlength="6" maxlength="128" required><button class="icon-button" type="button" data-toggle-password="new-password" aria-label="Hiện mật khẩu" aria-pressed="false"><svg class="icon"><use href="#i-eye"/></svg></button></div><div class="form-text">Mật khẩu sẽ được băm trước khi lưu.</div></div>
+              <div class="col-md-7 col-xl-3"><label class="form-label" for="new-role">Vai trò</label><select class="form-select" id="new-role" name="role" aria-describedby="new-role-description"><option value="editor" selected>Editor — Biên tập viên</option><option value="user">User — Đọc báo</option><option value="admin">Admin — Quản trị viên</option></select><div class="form-text" id="new-role-description">Xem thư viện; đăng, sửa và xóa bài của mình.</div></div>
+              <div class="col-md-5 col-xl-3 account-submit"><button class="btn btn-primary w-100" type="submit"><svg class="icon"><use href="#i-plus"/></svg> Thêm tài khoản</button></div>
+            </div>
+            <p class="form-feedback" id="account-feedback" role="status" hidden></p>
+          </form>
+          <div class="table-responsive"><table class="table align-middle admin-table staff-accounts-table"><thead><tr><th scope="col">Tài khoản</th><th scope="col">Mật khẩu đã băm</th><th scope="col">Vai trò và quyền hạn</th><th scope="col" class="text-end">Thao tác</th></tr></thead><tbody id="accounts-table-body"></tbody></table></div>
+          <div class="panel-footnote"><svg class="icon"><use href="#i-lock"/></svg> Chỉ Admin được đổi quyền. Tài khoản gốc và tài khoản đang đăng nhập không thể bị xóa hoặc đổi vai trò.</div>
+        </section>
+
+        <section id="admin-tab-api" class="admin-panel" aria-labelledby="api-panel-heading" hidden>
+          <div class="panel-heading"><div><h2 id="api-panel-heading">Kết nối nguồn tin</h2><p>Mở rộng dòng tin của bạn với NewsAPI.org.</p></div><span class="soft-label"><svg class="icon"><use href="#i-globe"/></svg> NewsAPI</span></div>
+          <div class="api-config-body"><div class="api-connection-card"><span class="api-brand">N<span>↗</span></span><div><h3>NewsAPI.org</h3><p>Công nghệ · Kinh doanh · Thể thao · Giải trí</p></div><span id="api-connection-badge" class="connection-badge">Chưa kết nối</span></div>
+            <div id="api-environment-note" class="api-environment-note" role="note"></div>
+            <form id="api-form" novalidate><label class="form-label" for="api-key">API Key</label><div class="password-field"><input id="api-key" class="form-control" type="password" autocomplete="off" spellcheck="false" maxlength="128" placeholder="Nhập API Key của NewsAPI.org"><button class="icon-button" type="button" data-toggle-password="api-key" aria-label="Hiện API Key" aria-pressed="false"><svg class="icon"><use href="#i-eye"/></svg></button></div><div class="form-text">Khóa được lưu trong LocalStorage của trình duyệt này.</div><p class="form-feedback" id="api-feedback" role="status" hidden></p><div class="d-flex flex-wrap gap-2 mt-4"><button class="btn btn-primary" type="submit"><svg class="icon"><use href="#i-check"/></svg> Lưu & kiểm tra kết nối</button><button id="remove-api-key" class="btn btn-light" type="button">Gỡ API Key</button></div></form>
+            <div class="api-guide"><h3>Chưa có API Key?</h3><p>Đăng ký tại <a href="https://newsapi.org/register" target="_blank" rel="noopener noreferrer">NewsAPI.org <svg class="icon"><use href="#i-external"/></svg></a>, sao chép API Key và dán vào ô phía trên.</p><p>Gói Developer chỉ dành cho phát triển và cho phép CORS trên localhost. Hãy chạy bằng Live Server hoặc máy chủ localhost; khi triển khai thực tế cần gói phù hợp. <a href="https://newsapi.org/pricing" target="_blank" rel="noopener noreferrer">Xem điều kiện sử dụng</a>.</p><p>Bấm “Dịch sang tiếng Việt” trên trang chủ để dịch tiêu đề và mô tả của tin quốc tế. Bấm tiêu đề hoặc “Đọc tiếp” để mở trang đọc tin riêng, có ảnh, thông tin nguồn, trích đoạn và chỉnh cỡ chữ. Trong trang đọc, “Dịch tiếng Việt” dịch thêm trích đoạn; “Báo gốc” mở trang báo nguồn. NewsAPI chỉ cung cấp một phần nội dung của bài viết. Bản dịch và lựa chọn ngôn ngữ được lưu trên trình duyệt; bài viết của tòa soạn luôn được ưu tiên.</p><p>Ưu tiên bộ dịch tích hợp trên Chrome máy tính (lần đầu có thể cần tải bộ dịch). Khi không hỗ trợ, phần văn bản cần dịch được gửi đến <a href="https://mymemory.translated.net/doc/usagelimits.php" target="_blank" rel="noopener noreferrer">MyMemory</a>, miễn phí tối đa 5.000 ký tự/ngày. Nếu hết hạn mức hoặc lỗi kết nối, phần chưa dịch vẫn hiển thị bản gốc và có nút thử lại.</p></div>
+            <div class="local-security-note"><svg class="icon"><use href="#i-lock"/></svg><p>Đây là bản demo Frontend: dữ liệu, API Key và phiên đăng nhập nằm trên trình duyệt. SHA-256 minh họa việc băm mật khẩu; ứng dụng thực tế cần máy chủ xác thực và cơ chế băm mật khẩu có salt.</p></div>
+          </div>
+        </section>
+        <section id="admin-tab-appearance" class="admin-panel admin-appearance-panel" aria-labelledby="admin-appearance-heading" hidden>
+          <div class="panel-heading"><div><h2 id="admin-appearance-heading">Màu sắc và hiển thị</h2><p>Tùy chỉnh theo sở thích của bạn. Thay đổi được áp dụng ngay.</p></div><span class="soft-label"><svg class="icon"><use href="#i-check"/></svg> Tự động lưu</span></div>
+          <div id="admin-appearance-content"></div>
+        </section>
+      </main>
+      <footer class="admin-footer">NHỊP. Editorial Studio <span>Không gian cho những câu chuyện đáng kể.</span></footer>
+    </div>
+  </div>
+
+  <dialog id="appearance-dialog" class="app-dialog appearance-dialog" aria-labelledby="appearance-title" aria-describedby="appearance-description">
+    <header class="appearance-heading"><div><span class="appearance-eyebrow">THEO CÁCH CỦA BẠN</span><h2 id="appearance-title">Cài đặt giao diện</h2><p id="appearance-description">Chọn màu sắc và ánh sáng hợp với bạn.</p></div><button type="button" class="icon-button" data-appearance-close aria-label="Đóng cài đặt giao diện"><svg class="icon"><use href="#i-close"/></svg></button></header>
+    <div id="appearance-controls">
+    <div class="appearance-body">
+      <fieldset class="appearance-section"><legend>Chế độ hiển thị</legend><div class="appearance-modes">
+        <label class="appearance-mode"><input class="visually-hidden" type="radio" name="appearance-mode" value="light"><span><svg class="icon"><use href="#i-sun"/></svg><strong>Sáng</strong></span></label>
+        <label class="appearance-mode"><input class="visually-hidden" type="radio" name="appearance-mode" value="dark"><span><svg class="icon"><use href="#i-moon"/></svg><strong>Tối</strong></span></label>
+        <label class="appearance-mode"><input class="visually-hidden" type="radio" name="appearance-mode" value="system" checked><span><svg class="icon"><use href="#i-monitor"/></svg><strong>Hệ thống</strong></span></label>
+      </div><p id="appearance-mode-note" class="appearance-help">Theo hệ thống sẽ tự đổi theo cài đặt trên thiết bị.</p></fieldset>
+      <fieldset class="appearance-section"><legend>Màu chủ đạo</legend><p class="appearance-help">Áp dụng cho nút, thanh điều hướng và các điểm nhấn.</p><div class="appearance-colors">
+        <button type="button" class="appearance-color" data-appearance-color="#244c3d" style="--swatch:#244c3d" aria-label="Màu nguyên bản" aria-pressed="true"><span class="appearance-swatch"><svg class="icon"><use href="#i-check"/></svg></span><span>Nguyên bản</span></button>
+        <button type="button" class="appearance-color" data-appearance-color="#3b64c4" style="--swatch:#3b64c4" aria-label="Màu xanh dương" aria-pressed="false"><span class="appearance-swatch"><svg class="icon"><use href="#i-check"/></svg></span><span>Xanh dương</span></button>
+        <button type="button" class="appearance-color" data-appearance-color="#8659bf" style="--swatch:#8659bf" aria-label="Màu tím" aria-pressed="false"><span class="appearance-swatch"><svg class="icon"><use href="#i-check"/></svg></span><span>Tím</span></button>
+        <button type="button" class="appearance-color" data-appearance-color="#c04d78" style="--swatch:#c04d78" aria-label="Màu hồng" aria-pressed="false"><span class="appearance-swatch"><svg class="icon"><use href="#i-check"/></svg></span><span>Hồng</span></button>
+        <button type="button" class="appearance-color" data-appearance-color="#c96a35" style="--swatch:#c96a35" aria-label="Màu cam" aria-pressed="false"><span class="appearance-swatch"><svg class="icon"><use href="#i-check"/></svg></span><span>Cam</span></button>
+        <button type="button" class="appearance-color" data-appearance-color="#167f78" style="--swatch:#167f78" aria-label="Màu xanh ngọc" aria-pressed="false"><span class="appearance-swatch"><svg class="icon"><use href="#i-check"/></svg></span><span>Xanh ngọc</span></button>
+      </div><label class="appearance-custom-label" for="appearance-custom-color">Hoặc chọn màu của bạn</label><div class="appearance-custom-control"><input type="color" id="appearance-custom-color" value="#244c3d" aria-label="Chọn màu tùy chỉnh"><label class="visually-hidden" for="appearance-color-hex">Mã màu HEX</label><input type="text" id="appearance-color-hex" value="#244C3D" maxlength="7" spellcheck="false" autocomplete="off" aria-describedby="appearance-color-error" placeholder="#244C3D"><span>HEX</span></div><p id="appearance-color-error" class="appearance-color-error" role="alert" hidden>Nhập mã màu gồm 6 ký tự HEX, ví dụ #8659BF.</p></fieldset>
+      <div class="appearance-preview" aria-hidden="true"><span class="appearance-preview-mark">✳</span><div><strong>Một góc nhìn mới.</strong><span>Màu sắc thay đổi ngay khi bạn chọn.</span></div><span class="appearance-preview-tag">NHỊP.</span></div>
+    </div>
+    <footer class="appearance-footer"><p id="appearance-save-status" role="status" aria-live="polite">Lựa chọn được lưu trên trình duyệt này.</p><div><button class="appearance-reset" type="button" data-appearance-reset>Khôi phục mặc định</button><button class="btn btn-primary" type="button" data-appearance-close>Xong</button></div></footer>
+    </div>
+  </dialog>
+
+  <dialog id="login-dialog" class="app-dialog login-dialog" aria-labelledby="login-title">
+    <div class="dialog-body"><button class="dialog-close icon-button" data-close-dialog="login-dialog" aria-label="Đóng hộp thoại"><svg class="icon"><use href="#i-close"/></svg></button><span class="login-emblem"><svg class="icon"><use href="#i-lock"/></svg></span><p class="eyebrow">NHỊP. EDITORIAL STUDIO</p><h2 id="login-title">Chào mừng trở lại.</h2><p class="dialog-intro">Đăng nhập để tiếp tục những câu chuyện của bạn.</p><form id="login-form" novalidate><label class="form-label" for="login-username">Tên đăng nhập</label><input id="login-username" class="form-control mb-3" autocomplete="username" maxlength="32" placeholder="Nhập tên đăng nhập" required><label class="form-label" for="login-password">Mật khẩu</label><div class="password-field"><input id="login-password" class="form-control" type="password" autocomplete="current-password" maxlength="128" placeholder="Nhập mật khẩu" required><button type="button" class="icon-button" data-toggle-password="login-password" aria-label="Hiện mật khẩu" aria-pressed="false"><svg class="icon"><use href="#i-eye"/></svg></button></div><p id="login-feedback" class="form-feedback" role="alert" hidden></p><button type="submit" class="btn btn-primary w-100 mt-4">Đăng nhập <svg class="icon"><use href="#i-arrow"/></svg></button></form><p class="login-footnote"><svg class="icon"><use href="#i-lock"/></svg> Mật khẩu được băm bằng SHA-256 trước khi lưu.</p></div>
+  </dialog>
+
+  <dialog id="article-dialog" class="app-dialog article-dialog" aria-labelledby="article-dialog-title"><div class="reader-modal-toolbar"><span class="reader-modal-brand">nhịp<span>.</span></span><span id="reader-section-label">GÓC NHÌN TỪ TÒA SOẠN</span><button class="icon-button" data-close-dialog="article-dialog" aria-label="Đóng bài viết"><svg class="icon"><use href="#i-close"/></svg></button></div><div id="article-detail"></div></dialog>
+
+  <dialog id="editor-dialog" class="app-dialog editor-dialog" aria-labelledby="editor-title"><div class="dialog-body"><div class="editor-dialog-heading"><div><p class="eyebrow">MỘT CÂU CHUYỆN MỚI</p><h2 id="editor-title">Viết điều đáng đọc.</h2></div><button class="icon-button" data-close-dialog="editor-dialog" aria-label="Đóng trình soạn bài"><svg class="icon"><use href="#i-close"/></svg></button></div><form id="article-form" novalidate><div class="row g-3"><div class="col-12"><label class="form-label" for="post-title">Tiêu đề <span class="required-mark">*</span></label><input id="post-title" class="form-control" placeholder="Một tiêu đề khiến người đọc muốn dừng lại…" maxlength="180" required></div><div class="col-md-5"><label class="form-label" for="post-category">Danh mục <span class="required-mark">*</span></label><select id="post-category" class="form-select" required><option value="general">Tổng hợp</option><option value="technology">Công nghệ</option><option value="business">Kinh doanh</option><option value="sports">Thể thao</option><option value="entertainment">Giải trí</option></select></div><div class="col-md-7"><label class="form-label" for="post-image">Link ảnh đại diện</label><input id="post-image" class="form-control" type="url" placeholder="https://…" maxlength="2048"><div class="form-text">Để trống để dùng ảnh mặc định. Chỉ chấp nhận HTTP/HTTPS.</div></div><div class="col-12"><label class="form-label" for="post-description">Mô tả ngắn <span class="required-mark">*</span></label><textarea id="post-description" class="form-control" rows="2" placeholder="Tóm tắt điều thú vị nhất trong câu chuyện của bạn…" maxlength="500" required></textarea></div><div class="col-12"><div class="d-flex justify-content-between"><label class="form-label" for="post-content">Nội dung chi tiết <span class="required-mark">*</span></label><span class="content-counter" id="content-counter">0 ký tự</span></div><textarea id="post-content" class="form-control content-input" rows="8" placeholder="Bắt đầu câu chuyện của bạn tại đây…" maxlength="50000" required></textarea><div class="form-text">Nội dung văn bản thuần. Xuống dòng để chia đoạn.</div></div></div><p id="article-feedback" class="form-feedback" role="alert" hidden></p><div class="editor-form-footer"><span><span class="live-dot"></span> Bài viết được lưu trên trình duyệt này</span><div><button type="button" class="btn btn-light" data-close-dialog="editor-dialog">Hủy</button><button class="btn btn-primary" type="submit">Đăng bài viết <svg class="icon"><use href="#i-arrow"/></svg></button></div></div></form></div></dialog>
+  <button id="scroll-top" class="scroll-top-button" type="button" aria-label="Trở về đầu trang" title="Trở về đầu trang" hidden><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+  <div class="toast-region" id="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+  <noscript><div class="noscript-message">Vui lòng bật JavaScript để đọc tin và sử dụng hệ thống quản trị.</div></noscript>
+</body>
+</html>
